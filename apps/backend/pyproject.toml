@@ -23,7 +23,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "httpx>=0.28.1",
-    "pikepdf==10.18.2",
+    "pikepdf==10.18.4",
     "pyhanko==0.38.2",
     "pytest>=9.2.0",
     "ruff>=0.17.6",
